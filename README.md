@@ -81,7 +81,7 @@ The prototype currently uses:
 
 The PCB was designed in **KiCad**.
 
-<img src="PCB/PCB_preview.png" width="300" alt="Pcb front view">  <img src="IMAGES/pcb_back.png" width="300" alt="Pcb back view">
+<img src="IMAGES/pcb_front.png" width="300" alt="Pcb front view">  <img src="IMAGES/pcb_back.png" width="300" alt="Pcb back view">
 
 The repository contains:
 
