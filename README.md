@@ -1,6 +1,6 @@
 # Cyber-Swiss-Knife
 A Custom hacking/testing and a cool tool that can be used as a watch and a NFC key for such things as cards, scooters etc. it has security systems and a ESP32-S3-N16R8  on it.
-![3D CAD view:](IMAGES/Cyberfinal_Detailed.png)
+![3D CAD view:](IMAGES/cyberswiss.png)
 
 ## Required Library Setup
 ### Open Arduino IDE and install the following libraries via Tools -> Manage Libraries:
@@ -27,6 +27,7 @@ Open **Kicad** and the schematic file through there,
 
 ## Features
 
+![3D CAD view:](IMAGES/Cyberfinal_Detailed.png)
 This Hacking tool works as a keychain on your bag, a watch, an nfc wallet and a  wireless connections trolling-tool.
 1- Wireless Connections Sniffing/copying
 
@@ -80,7 +81,7 @@ The prototype currently uses:
 
 The PCB was designed in **KiCad**.
 
-<img src="PCB/PCB_preview.png" width="300" alt="Pcb front view">  <img src="IMAGES/PCB_back.png" width="300" alt="Pcb back view">
+<img src="PCB/PCB_preview.png" width="300" alt="Pcb front view">  <img src="IMAGES/pcb_back.png" width="300" alt="Pcb back view">
 
 The repository contains:
 
