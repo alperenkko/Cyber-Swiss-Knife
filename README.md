@@ -1,6 +1,6 @@
 # Cyber-Swiss-Knife
 A Custom hacking/testing and a cool tool that can be used as a watch and a NFC key for such things as cards, scooters etc. it has security systems and a ESP32-S3-N16R8  on it.
-![3D CAD view:](IMAGES/Cyber_swiss_detailed.png)
+![3D CAD view:](IMAGES/Cyberfinal_Detailed.png)
 
 ## Required Library Setup
 ### Open Arduino IDE and install the following libraries via Tools -> Manage Libraries:
